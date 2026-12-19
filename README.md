@@ -14,7 +14,7 @@ I build software for places where things can't break.
 
 For **15+ years** I've worked in technology, the last decade building secure, scalable systems for government agencies and regulated industries: the Florida Department of Transportation, and before that, nuclear energy and utilities (Entergy, Exelon, Constellation). Now I apply that same rigor to AI systems and automation: LLM agents, MCP architectures, and intelligent workflow tools that hold up in high-compliance environments.
 
-Currently contracted through **GFT to support FDOT District 6's Program Management Unit**, where I lead architecture and technical direction for internal tools and own the district's Power BI practice: workspaces, data governance, and reporting standards.
+Currently contracted through **GFT to support FDOT District 6's Program Management Unit**, where I design and build reporting and data pipelines and own the district's Power BI practice: workspaces, data governance, and reporting standards.
 
 **Languages:** English · Spanish · Portuguese
 
@@ -39,7 +39,7 @@ Currently contracted through **GFT to support FDOT District 6's Program Manageme
 ### GFT | Senior Software Engineer *(Mar 2024 to Present)*
 *Contracted to FDOT District 6, Program Management Unit · Miami, FL*
 
-Lead architecture and technical direction for internal government tools, from web applications to automated reporting pipelines, and own the district's Power BI governance: workspace structure, dataset standards, and best practices. Partner with stakeholders across technical, operational, and leadership levels to define requirements, deliver solutions, and train end users.
+Design and build reporting and data pipelines for program managers and leadership (SQL Server, SSRS, Power BI), and own the district's Power BI governance: workspace structure, dataset standards, and best practices. Partner with stakeholders across technical, operational, and leadership levels to define requirements, deliver solutions, and train end users.
 
 ---
 
