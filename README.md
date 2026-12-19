@@ -72,20 +72,6 @@ Strategic technology advisor to small businesses and startups, owning the client
 
 ## 🔖 Notable Projects
 
-### 📊 FDOT District 6: 5-Year Program Management Report
-*GFT / FDOT District 6 · 2026*
-
-Designed and delivered the authoritative 5-year work program funding report for District 6 program managers and leadership, eliminating manual data compilation from disparate systems.
-
-- Built a multi-stage SQL Server pipeline consolidating funded project data across all active work program items and phases for a 7-year fiscal window (2026 to 2032)
-- Implemented three-tier version precedence (Tentative, then Adopted, then Candidate) and deferred-row exclusion logic to ensure only the most current, authoritative data reaches decision-makers
-- Delivered three reporting surfaces: **Excel workbook** for offline planning, **SSRS Paginated Report** on Power BI Government cloud (filterable by program manager), and a **Power BI Interactive Dashboard** for trend analysis and QA validation
-- Integrated work program and project management data sources with cross-database joins and indexed output tables optimized for manager, project, and phase filtering
-
-**Stack:** SQL Server · T-SQL · Power BI · SSRS · DAX · Power BI Government Cloud
-
----
-
 ### 🔒 [sqlserver-readonly-mcp](https://github.com/william-grullon/sqlserver-readonly-mcp)
 *Open-source reference build · 2026*
 
