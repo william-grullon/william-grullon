@@ -1,7 +1,7 @@
 # 👋 Hi, I'm William Grullon
 
 **Senior Software Engineer** | Miami, FL
-*Solutions Architecture, Data & AI for Government & Regulated Industries*
+*Solutions Architecture, Data & AI for Regulated Industries*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-william--grullon-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/william-grullon)
 [![Website](https://img.shields.io/badge/Website-williamgrullon.com-2D5BE3?style=flat&logo=googlechrome&logoColor=white)](https://www.williamgrullon.com)
