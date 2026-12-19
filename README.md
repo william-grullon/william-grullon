@@ -43,7 +43,7 @@ Lead architecture and technical direction for internal government tools, from we
 
 ---
 
-### Oriens LLC | Founder & Principal Consultant *(Dec 2023 to Present)*
+### Oriens.co | Founder & Principal Consultant *(Dec 2025 to Present)*
 *Remote / Miami, FL*
 
 My consulting practice for AI systems and automation, bringing regulated-industry rigor to intelligent tools for businesses and public-sector teams. Selected projects:
