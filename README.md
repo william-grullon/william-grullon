@@ -36,7 +36,7 @@ Currently contracted through **GFT to support FDOT District 6's Program Manageme
 
 ## 💼 Experience
 
-### GFT | Application / Report Developer *(Mar 2024 to Present)*
+### GFT | Senior Software Engineer *(Mar 2024 to Present)*
 *Contracted to FDOT District 6, Program Management Unit · Miami, FL*
 
 Lead architecture and technical direction for internal government tools, from web applications to automated reporting pipelines, and own the district's Power BI governance: workspace structure, dataset standards, and best practices. Partner with stakeholders across technical, operational, and leadership levels to define requirements, deliver solutions, and train end users.
