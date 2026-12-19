@@ -48,7 +48,7 @@ Lead architecture and technical direction for internal government tools, from we
 
 My consulting practice for AI systems and automation, bringing regulated-industry rigor to intelligent tools for businesses and public-sector teams. Selected projects:
 
-- **Meeting Automation Platform:** AI-driven note-taking, voice-to-text, smart task extraction, and LLM-based summaries for government project managers. Next.js, PostgreSQL, OpenAI.
+- **Meeting Automation Platform:** AI-driven note-taking, voice-to-text, smart task extraction, and LLM-based summaries for project managers. Next.js, PostgreSQL, OpenAI.
 - **AI WhatsApp Agent:** Intelligent customer assistant handling contextual replies, task routing, and fallback logic. OpenAI, Baileys, gRPC, WebSocket.
 - **Fleet Management Platform:** Inventory, customer history, and financials for an auto sales and rental business. React, Node.js, MySQL.
 - **Automation Microservices:** Event-driven inter-agent communication and workflow orchestration. MCP servers, WebHooks, Docker.
