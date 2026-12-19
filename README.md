@@ -48,6 +48,7 @@ Lead architecture and technical direction for internal government tools, from we
 
 My consulting practice for AI systems and automation, bringing regulated-industry rigor to intelligent tools for businesses and public-sector teams. Selected projects:
 
+- **[sqlserver-readonly-mcp](https://github.com/william-grullon/sqlserver-readonly-mcp):** Read-only MCP server in C# / .NET 8 that lets Claude query SQL Server through approved reporting views only, with 120 automated tests. C#, .NET 8, SQL Server, Docker.
 - **Meeting Automation Platform:** AI-driven note-taking, voice-to-text, smart task extraction, and LLM-based summaries for project managers. Next.js, PostgreSQL, OpenAI.
 - **AI WhatsApp Agent:** Intelligent customer assistant handling contextual replies, task routing, and fallback logic. OpenAI, Baileys, gRPC, WebSocket.
 - **Fleet Management Platform:** Inventory, customer history, and financials for an auto sales and rental business. React, Node.js, MySQL.
