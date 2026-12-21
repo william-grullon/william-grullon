@@ -99,7 +99,6 @@ Developed secure access control applications for critical nuclear infrastructure
 - **A.S., Computer Information Sciences**, Delaware Technical and Community College
 - 🏅 Microsoft Certified: Power Platform Developer Associate
 - 🏅 Diploma in Digital Marketing
-- 📋 PMP (Project Management Professional), in progress
 
 ---
 
